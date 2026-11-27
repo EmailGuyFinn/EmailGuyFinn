@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hello there 👋
+I'm Finn. I do things! For example... Email? Anyways we are given a Ideas to get started so I am going to list that!
 
-<!--
-**EmailGuyFinn/EmailGuyFinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+Here are some ideas to get me started:
 
 - 🔭 I’m currently working on ...
+  - Secret🤫🤫
 - 🌱 I’m currently learning ...
+  - HTML and CSS
 - 👯 I’m looking to collaborate on ...
+  - Different secret🤫
 - 🤔 I’m looking for help with ...
+  - CSS code
 - 💬 Ask me about ...
-- 📫 How to reach me: ...
+  - I don't know what to put here.
+- 📫 How to reach me:
+  - Through email, duh... wait, no, and Discord!
 - 😄 Pronouns: ...
+  - He/Him
 - ⚡ Fun fact: ...
--->
+  - I love Pugs! Especially mine!
+
+Ok, bye. Hope you're well!
