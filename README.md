@@ -20,4 +20,6 @@ Here are some ideas to get me started:
 - ⚡ Fun fact: ...
   - I love Pugs! Especially mine!
 
+Also check out [my site](https://emailguyfinn.github.io/)!
+
 Ok, bye. Hope you're well!
